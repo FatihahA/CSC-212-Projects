@@ -1,0 +1,238 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\GLP\\OpenGL-sch\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A5D12091-0EE5-4A43-ADC8-6FE3C591944D}|OpenGL-sch.vcxproj|C:\\GLP\\OpenGL-sch\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A5D12091-0EE5-4A43-ADC8-6FE3C591944D}|OpenGL-sch.vcxproj|solutionrelative:main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5D12091-0EE5-4A43-ADC8-6FE3C591944D}|OpenGL-sch.vcxproj|C:\\GLP\\OpenGL-sch\\default.vert||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A5D12091-0EE5-4A43-ADC8-6FE3C591944D}|OpenGL-sch.vcxproj|solutionrelative:default.vert||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5D12091-0EE5-4A43-ADC8-6FE3C591944D}|OpenGL-sch.vcxproj|C:\\GLP\\OpenGL-sch\\Texture.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A5D12091-0EE5-4A43-ADC8-6FE3C591944D}|OpenGL-sch.vcxproj|solutionrelative:Texture.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5D12091-0EE5-4A43-ADC8-6FE3C591944D}|OpenGL-sch.vcxproj|C:\\GLP\\OpenGL-sch\\default.frag||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A5D12091-0EE5-4A43-ADC8-6FE3C591944D}|OpenGL-sch.vcxproj|solutionrelative:default.frag||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5D12091-0EE5-4A43-ADC8-6FE3C591944D}|OpenGL-sch.vcxproj|C:\\GLP\\OpenGL-sch\\VBO.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A5D12091-0EE5-4A43-ADC8-6FE3C591944D}|OpenGL-sch.vcxproj|solutionrelative:VBO.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5D12091-0EE5-4A43-ADC8-6FE3C591944D}|OpenGL-sch.vcxproj|C:\\GLP\\OpenGL-sch\\stb.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A5D12091-0EE5-4A43-ADC8-6FE3C591944D}|OpenGL-sch.vcxproj|solutionrelative:stb.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5D12091-0EE5-4A43-ADC8-6FE3C591944D}|OpenGL-sch.vcxproj|C:\\GLP\\OpenGL-sch\\shaderClass.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A5D12091-0EE5-4A43-ADC8-6FE3C591944D}|OpenGL-sch.vcxproj|solutionrelative:shaderClass.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5D12091-0EE5-4A43-ADC8-6FE3C591944D}|OpenGL-sch.vcxproj|C:\\GLP\\OpenGL-sch\\shaderClass.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A5D12091-0EE5-4A43-ADC8-6FE3C591944D}|OpenGL-sch.vcxproj|solutionrelative:shaderClass.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5D12091-0EE5-4A43-ADC8-6FE3C591944D}|OpenGL-sch.vcxproj|C:\\GLP\\OpenGL-sch\\VAO.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A5D12091-0EE5-4A43-ADC8-6FE3C591944D}|OpenGL-sch.vcxproj|solutionrelative:VAO.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5D12091-0EE5-4A43-ADC8-6FE3C591944D}|OpenGL-sch.vcxproj|C:\\GLP\\OpenGL-sch\\VAO.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A5D12091-0EE5-4A43-ADC8-6FE3C591944D}|OpenGL-sch.vcxproj|solutionrelative:VAO.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5D12091-0EE5-4A43-ADC8-6FE3C591944D}|OpenGL-sch.vcxproj|C:\\GLP\\OpenGL-sch\\VBO.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A5D12091-0EE5-4A43-ADC8-6FE3C591944D}|OpenGL-sch.vcxproj|solutionrelative:VBO.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5D12091-0EE5-4A43-ADC8-6FE3C591944D}|OpenGL-sch.vcxproj|C:\\GLP\\OpenGL-sch\\EBO.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A5D12091-0EE5-4A43-ADC8-6FE3C591944D}|OpenGL-sch.vcxproj|solutionrelative:EBO.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5D12091-0EE5-4A43-ADC8-6FE3C591944D}|OpenGL-sch.vcxproj|C:\\GLP\\OpenGL-sch\\EBO.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A5D12091-0EE5-4A43-ADC8-6FE3C591944D}|OpenGL-sch.vcxproj|solutionrelative:EBO.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Texture.h",
+              "DocumentMoniker": "C:\\GLP\\OpenGL-sch\\Texture.h",
+              "RelativeDocumentMoniker": "Texture.h",
+              "ToolTip": "C:\\GLP\\OpenGL-sch\\Texture.h",
+              "RelativeToolTip": "Texture.h",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAEAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-27T22:45:44.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "stb.cpp",
+              "DocumentMoniker": "C:\\GLP\\OpenGL-sch\\stb.cpp",
+              "RelativeDocumentMoniker": "stb.cpp",
+              "ToolTip": "C:\\GLP\\OpenGL-sch\\stb.cpp",
+              "RelativeToolTip": "stb.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-27T21:45:54.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "default.frag",
+              "DocumentMoniker": "C:\\GLP\\OpenGL-sch\\default.frag",
+              "RelativeDocumentMoniker": "default.frag",
+              "ToolTip": "C:\\GLP\\OpenGL-sch\\default.frag",
+              "RelativeToolTip": "default.frag",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-27T20:43:45.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "default.vert",
+              "DocumentMoniker": "C:\\GLP\\OpenGL-sch\\default.vert",
+              "RelativeDocumentMoniker": "default.vert",
+              "ToolTip": "C:\\GLP\\OpenGL-sch\\default.vert",
+              "RelativeToolTip": "default.vert",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-27T20:43:20.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\GLP\\OpenGL-sch\\main.cpp",
+              "RelativeDocumentMoniker": "main.cpp",
+              "ToolTip": "C:\\GLP\\OpenGL-sch\\main.cpp",
+              "RelativeToolTip": "main.cpp",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAAC4AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-27T20:42:18.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "VAO.cpp",
+              "DocumentMoniker": "C:\\GLP\\OpenGL-sch\\VAO.cpp",
+              "RelativeDocumentMoniker": "VAO.cpp",
+              "ToolTip": "C:\\GLP\\OpenGL-sch\\VAO.cpp",
+              "RelativeToolTip": "VAO.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-27T19:59:47.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "VAO.h",
+              "DocumentMoniker": "C:\\GLP\\OpenGL-sch\\VAO.h",
+              "RelativeDocumentMoniker": "VAO.h",
+              "ToolTip": "C:\\GLP\\OpenGL-sch\\VAO.h",
+              "RelativeToolTip": "VAO.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-27T19:51:48.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EBO.cpp",
+              "DocumentMoniker": "C:\\GLP\\OpenGL-sch\\EBO.cpp",
+              "RelativeDocumentMoniker": "EBO.cpp",
+              "ToolTip": "C:\\GLP\\OpenGL-sch\\EBO.cpp",
+              "RelativeToolTip": "EBO.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-27T19:44:03.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EBO.h",
+              "DocumentMoniker": "C:\\GLP\\OpenGL-sch\\EBO.h",
+              "RelativeDocumentMoniker": "EBO.h",
+              "ToolTip": "C:\\GLP\\OpenGL-sch\\EBO.h",
+              "RelativeToolTip": "EBO.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-27T19:41:41.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "VBO.cpp",
+              "DocumentMoniker": "C:\\GLP\\OpenGL-sch\\VBO.cpp",
+              "RelativeDocumentMoniker": "VBO.cpp",
+              "ToolTip": "C:\\GLP\\OpenGL-sch\\VBO.cpp",
+              "RelativeToolTip": "VBO.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-27T19:32:38.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "VBO.h",
+              "DocumentMoniker": "C:\\GLP\\OpenGL-sch\\VBO.h",
+              "RelativeDocumentMoniker": "VBO.h",
+              "ToolTip": "C:\\GLP\\OpenGL-sch\\VBO.h",
+              "RelativeToolTip": "VBO.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-27T19:27:16.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "shaderClass.cpp",
+              "DocumentMoniker": "C:\\GLP\\OpenGL-sch\\shaderClass.cpp",
+              "RelativeDocumentMoniker": "shaderClass.cpp",
+              "ToolTip": "C:\\GLP\\OpenGL-sch\\shaderClass.cpp",
+              "RelativeToolTip": "shaderClass.cpp",
+              "ViewState": "AgIAABkAAAAAAAAAAAAYwCgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-27T18:29:47.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "shaderClass.h",
+              "DocumentMoniker": "C:\\GLP\\OpenGL-sch\\shaderClass.h",
+              "RelativeDocumentMoniker": "shaderClass.h",
+              "ToolTip": "C:\\GLP\\OpenGL-sch\\shaderClass.h",
+              "RelativeToolTip": "shaderClass.h",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-27T13:54:08.265Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
